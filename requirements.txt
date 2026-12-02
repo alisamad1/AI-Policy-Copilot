@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+streamlit
+PyMuPDF
+python-dotenv
+pydantic
+google-genai
+qdrant-client
+sentence-transformers
+rank-bm25
+ragas
+langfuse
+pytest
+httpx
+faiss-cpu
+langchain-community
